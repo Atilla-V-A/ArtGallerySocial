@@ -28,7 +28,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm mb-4">
   <div class="container">
-    <a class="navbar-brand text-white" href="index.php">🎨 ART GALLERY</a>
+    <a class="navbar-brand text-white" href="index.php">PINArt</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -50,11 +50,7 @@ if (session_status() === PHP_SESSION_NONE) {
       
       <ul class="navbar-nav ms-auto align-items-center">
         <?php if (isset($_SESSION['user_id'])): ?>
-            <li class="nav-item me-3">
-                <span class="navbar-text text-light fw-semibold">
-                    Welcome, @<?= htmlspecialchars($_SESSION['username']); ?>
-                </span>
-            </li>
+            
             <li class="nav-item">
                 <a class="btn btn-sm btn-outline-light me-3" href="upload.php">+ Share Art</a>
             </li>
