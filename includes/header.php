@@ -8,11 +8,30 @@ if (session_status() === PHP_SESSION_NONE) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Art Gallery & Social Platform</title>
+    <title>PINArt</title>
+      <!-- Favicon olarak basit bir SVG ikon ekleyelim -->
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+        <rect width='100' height='100' rx='25' fill='%23fa314a'/>
+        <path d='M30 30h25a15 15 0 0 1 0 30H30m0-30v40m22-10l13 20M52 60L42 35' 
+              stroke='white' 
+              stroke-width='10' 
+              stroke-linecap='round' 
+              stroke-linejoin='round' 
+              fill='none'/>
+    </svg>">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
-        body { background-color: #f8f9fa; }
-        .navbar-brand { font-weight: 700; letter-spacing: 1px; }
+        /* Sayfanın en alta kadar esnemesini ve footer hizasını garantileyen kurallar */
+        html {
+            position: relative;
+            min-height: 100%;
+        }
+        body { 
+            background-color: #f8f9fa; 
+            margin-bottom: 100px; /* Footer yüksekliği kadar taban boşluğu */
+        }
         
         /* Kartların Tatlı Hover Efekti */
         .art-card {
@@ -28,7 +47,22 @@ if (session_status() === PHP_SESSION_NONE) {
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm mb-4">
   <div class="container">
-    <a class="navbar-brand text-white" href="index.php">PINArt</a>
+  <a class="navbar-brand d-flex align-items-center gap-2 text-white" href="index.php" style="line-height: 1; padding-top: 0; padding-bottom: 0;">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 28px; height: 28px; display: block;">
+      <rect width="100" height="100" rx="25" fill="#fa314a"/>
+      <path d="M30 30h25a15 15 0 0 1 0 30H30m0-30v40m22-10l13 20M52 60L42 35" 
+            stroke="white" 
+            stroke-width="10" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" 
+            fill="none"/>
+  </svg>
+  
+  <span style="display: inline-block; transform: translateY(1px); font-weight: 700; letter-spacing: 0.5px;">
+    PIN<span style="color: #fa314a;">Art</span>
+  </span>
+</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon"></span>
     </button>

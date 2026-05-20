@@ -36,7 +36,7 @@ $result = mysqli_query($conn, $query);
             -webkit-background-clip: text; 
             -webkit-text-fill-color: transparent;
             display: inline-block;">
-            Explore Arts
+            Explore
         </h1>
         <p class="text-muted mb-0" style="font-size: 1rem;">
             Click on any artwork to view details, like, and leave comments.
@@ -73,7 +73,7 @@ $result = mysqli_query($conn, $query);
                             <button class="btn btn-sm <?= $row['UserLiked'] ? 'btn-danger' : 'btn-outline-danger'; ?> rounded-pill px-3" id="feed-like-btn-<?= $row['Id']; ?>" onclick="toggleLike(<?= $row['Id']; ?>)">
                                 ❤️ <span id="feed-like-count-<?= $row['Id']; ?>"><?= $row['TotalLikes']; ?></span> Likes
                             </button>
-                            <span class="text-muted small" style="cursor:pointer;" onclick="triggerCardClick(this)">💬 Comment</span>
+                            <span class="text-muted small" style="cursor:pointer;" onclick="triggerCardClick(this)">Comment</span>
                         </div>
                     </div>
                 </div>
