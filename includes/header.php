@@ -62,7 +62,7 @@ if (session_status() === PHP_SESSION_NONE) {
   <span style="display: inline-block; transform: translateY(1px); font-weight: 700; letter-spacing: 0.5px;">
     PIN<span style="color: #fa314a;">Art</span>
   </span>
-</a>
+</a>  
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon"></span>
     </button>
